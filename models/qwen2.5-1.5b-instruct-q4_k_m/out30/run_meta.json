@@ -1,0 +1,13 @@
+{
+  "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "model_sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+  "quant": "Q4_K_M",
+  "prompts_sha256": "29c0ade23c99bedf96bf05ce914a3a92ff3c476f9e9ff044756d54d1df94a34a",
+  "n_items": 30,
+  "n_ctx": 2048,
+  "max_tokens": 256,
+  "temperature": 0.0,
+  "seed": 0,
+  "threads": 8,
+  "wall_s": 24.53
+}
