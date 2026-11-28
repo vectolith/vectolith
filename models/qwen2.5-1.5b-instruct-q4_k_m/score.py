@@ -74,9 +74,17 @@ def run_check(spec, text):
         return DIM_OF[name], n <= lim, "%d words (limit %d)" % (n, lim)
     if name == "no_markdown":
         if arg == "prose":
-            # code item: fences are wanted, prose around them is not
-            ok = cheap == text.strip()
-            return DIM_OF[name], ok, "no prose wrapper" if ok else "prose around code"
+            # code item: a lone fenced block is the wanted shape, prose around it is not.
+            # (Previously compared strip_fences(text) to text, which failed every
+            # correct bare fenced block and passed fenced code with prose around it.)
+            t = text.strip()
+            m = re.search("\x60\x60\x60[a-zA-Z0-9]*\n.*?\n\x60\x60\x60", t, re.S)
+            if m:
+                outside = (t[:m.start()] + t[m.end():]).strip()
+                ok = outside == ""
+                return DIM_OF[name], ok, "code only" if ok else "prose around code: %r" % outside[:60]
+            found = MD.search(t)
+            return DIM_OF[name], found is None, "code only" if not found else "markdown: %r" % (found.group(0),)
         found = MD.search(text)
         return DIM_OF[name], found is None, "clean" if not found else "markdown: %r" % (found.group(0),)
     if name == "regex":
