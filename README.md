@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/vectolith/vectolith/main/assets/branding/separated/logo-horizontal.svg" alt="Vectolith logo" width="700" />
+</div>
+
 # VECTOLITH
 
 Software engineer building AI systems, autonomous agents, operating systems and independent software.
