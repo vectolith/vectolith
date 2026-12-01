@@ -35,7 +35,13 @@ Software architecture · AI systems · Autonomous agents · Operating systems ·
 
 ## Stack
 
-[Languages, frameworks and tools to be added after verification.]
+- **Languages:** TypeScript, JavaScript, Python, C#
+- **Runtime & Frameworks:** Node.js 26, .NET
+- **Databases:** PostgreSQL
+- **Infrastructure:** Docker, Linux, Ubuntu, WSL
+- **AI & Model Development:** Ollama, Local LLMs, Model Fine-Tuning, AI Agent Systems
+- **Tools:** Git, GitHub
+- **Systems:** Operating Systems, Runtime Engineering, API Design, Distributed Systems
 
 ## Contact
 
