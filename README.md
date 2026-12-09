@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/vectolith/vectolith/main/assets/branding/logo-square-1024.png" alt="Vectolith" width="180" />
+</div>
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/vectolith/vectolith/main/assets/branding/separated/logo-horizontal.svg" alt="Vectolith" width="700" />
 </div>
 
