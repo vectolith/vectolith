@@ -1,9 +1,8 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vectolith/vectolith/main/assets/branding/logo-square-1024.png" alt="Vectolith" width="180" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/vectolith/vectolith/main/assets/branding/separated/logo-horizontal.svg" alt="Vectolith" width="700" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vectolith/vectolith/main/assets/branding/emblem-dark.png">
+    <img src="https://raw.githubusercontent.com/vectolith/vectolith/main/assets/branding/emblem-light.png" alt="Vectolith" width="180" />
+  </picture>
 </div>
 
 <h1 align="center">VECTOLITH</h1>
