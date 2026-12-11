@@ -23,15 +23,23 @@ I build independent software products and the systems behind them. My work spans
 
 I value clear architecture, technical ownership, dependable execution, security, and maintainability. I aim to build products that can stand on their own rather than depend unnecessarily on a single platform or provider.
 
-## Selected projects
+## Portfolio
 
-| Project | Focus |
+Every product below is independent: its own purpose, implementation, runtime, identity, data, deployment and release lifecycle. Maturity differs by product, and the [portfolio register](docs/PORTFOLIO_REGISTER.md) records the evidence-backed position for each one.
+
+| Product | Focus |
 | --- | --- |
-| [BLUD](https://github.com/vectolith/blud) | An open-source, self-hostable personal AI agent focused on continuity, permissions, persistent work, and dependable task execution. |
-| [VELNOR](https://github.com/vectolith/velnor) | A browser-based, VS Code-class development environment with a Monaco editor, workspace tools, live preview, and configurable AI assistance. |
-| [PLUCO Network](https://github.com/vectolith/pluco-network) | An NFT ownership protocol and marketplace built around independently maintained contracts and product infrastructure. |
+| [Blud](https://github.com/vectolith/blud) | Self-hostable personal agent with browser automation and a protected credential vault. |
+| [Velnor](https://github.com/vectolith/velnor) | Browser-based, VS Code-class development environment with a Monaco editor, workspace tools and configurable AI assistance. |
+| [Pluco](https://github.com/vectolith/pluco-network) | Digital-ownership protocol and marketplace built on independently maintained contracts. |
+| Models by Vectolith | Model research and model product: specifications, training, evaluation, registry and release artifacts. |
+| NYR | From-scratch x86-64 operating-system project with its own reproducible toolchain and boot validation. |
+| VaultETH | Self-custodial multi-chain wallet for iOS and Android. |
+| Cipher Messenger | Encrypted messaging client with its own homeserver configuration. |
+| Quietline Messenger | Encrypted messaging client with a distinct scope and its own homeserver configuration. |
+| AERYN | On-chain generative-art ERC-721 collection. |
 
-These projects have distinct product boundaries and release lifecycles. Their descriptions reflect repository documentation; planned capabilities are not presented as shipped functionality.
+Descriptions reflect repository documentation. Development-stage products are listed as such in the register and planned capabilities are not presented as shipped functionality.
 
 ## Engineering interests
 
