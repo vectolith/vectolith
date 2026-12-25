@@ -31,10 +31,10 @@ Every product below is independent: its own purpose, implementation, runtime, id
 | --- | --- |
 | [Blud](https://github.com/vectolith/blud) | Self-hostable personal agent with browser automation and a protected credential vault. |
 | [Velnor](https://github.com/vectolith/velnor) | Browser-based, VS Code-class development environment with a Monaco editor, workspace tools and configurable AI assistance. |
-| [Pluco](https://github.com/vectolith/pluco-network) | Digital-ownership protocol and marketplace built on independently maintained contracts. |
-| Models by Vectolith | Model research and model product: specifications, training, evaluation, registry and release artifacts. |
+| [Pluco](https://github.com/vectolith/pluco) | Digital art marketplace on Base: collections, minting, buying and selling. [pluco.pages.dev](https://pluco.pages.dev) |
+| [Ash Prime](https://github.com/vectolith/ash-prime) | Model research and model product: specifications, training, evaluation, registry and release artifacts. Dataset: [vectolith/distillation-lab](https://huggingface.co/datasets/vectolith/distillation-lab). |
 | NYR | From-scratch x86-64 operating-system project with its own reproducible toolchain and boot validation. |
-| VaultETH | Self-custodial multi-chain wallet for iOS and Android. |
+| [VaultETH](https://github.com/vectolith/VaultETH) | Self-custodial multi-chain wallet for iOS and Android. |
 | Cipher Messenger | Encrypted messaging client with its own homeserver configuration. |
 | Quietline Messenger | Encrypted messaging client with a distinct scope and its own homeserver configuration. |
 | AERYN | On-chain generative-art ERC-721 collection. |
