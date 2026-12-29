@@ -33,6 +33,7 @@ Every product below is independent: its own purpose, implementation, runtime, id
 | [Velnor](https://github.com/vectolith/velnor) | Browser-based, VS Code-class development environment with a Monaco editor, workspace tools and configurable AI assistance. |
 | [Pluco](https://github.com/vectolith/pluco) | Digital art marketplace on Base: collections, minting, buying and selling. [pluco.pages.dev](https://pluco.pages.dev) |
 | [Ash Prime](https://github.com/vectolith/ash-prime) | Model research and model product: specifications, training, evaluation, registry and release artifacts. Dataset: [vectolith/distillation-lab](https://huggingface.co/datasets/vectolith/distillation-lab). |
+| Models by Vectolith | Independent model research, training, evaluation, registry and release work. |
 | NYR | From-scratch x86-64 operating-system project with its own reproducible toolchain and boot validation. |
 | [VaultETH](https://github.com/vectolith/VaultETH) | Self-custodial multi-chain wallet for iOS and Android. |
 | Cipher Messenger | Encrypted messaging client with its own homeserver configuration. |
