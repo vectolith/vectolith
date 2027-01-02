@@ -29,7 +29,7 @@ Every product below is independent: its own purpose, implementation, runtime, id
 
 | Product | Focus |
 | --- | --- |
-| [Blud](https://github.com/vectolith/blud) | Self-hostable personal agent with browser automation and a protected credential vault. |
+| [Blud](https://github.com/vectolith/blud) | Free personal AI assistant that does things: live-streaming browser, direct tool/connector routing, and 16 one-tap OAuth connectors. Live at [blud.up.railway.app](https://blud.up.railway.app). Work blud does at a user’s request is attributed “Contributed by blud” (co-author trailer + PR footer across GitHub, GitLab, Bitbucket and Hugging Face); a standalone blud account on vectolith@gmail.com with the mascot as avatar is planned so blud shows as a named contributor. |
 | [Velnor](https://github.com/vectolith/velnor) | Browser-based, VS Code-class development environment with a Monaco editor, workspace tools and configurable AI assistance. |
 | [Pluco](https://github.com/plucolabs/pluco) | Digital art marketplace on Base: collections, minting, buying and selling. [pluco.pages.dev](https://pluco.pages.dev) |
 | [Ash Prime](https://github.com/vectolith/ash-prime) | Model research and model product: specifications, training, evaluation, registry and release artifacts. Dataset: [vectolith/distillation-lab](https://huggingface.co/datasets/vectolith/distillation-lab). |
